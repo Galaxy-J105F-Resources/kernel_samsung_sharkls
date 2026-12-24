@@ -262,7 +262,8 @@ dtb-$(CONFIG_MACH_J1ACEVELTE_LTN_OPEN) += sprd-scx35l_sharkls_j1acevelte_ltn_ope
 dtb-$(CONFIG_MACH_J1MINILTE) += sprd-scx35l_sharkls_j1minilte_rev00.dtb \
 				sprd-scx35l_sharkls_j1minilte_rev01.dtb \
 				sprd-scx35l_sharkls_j1minilte_rev02.dtb \
-				sprd-scx35l_sharkls_j1minilte_rev03.dtb
+				sprd-scx35l_sharkls_j1minilte_rev03.dtb \
+				sprd-scx35l_sharkls_j1minilte_rev04.dtb
 dtb-$(CONFIG_MACH_J3XLTE) += sprd-scx35l_sharkls_j3xlte_rev00.dtb \
 				sprd-scx35l_sharkls_j3xlte_rev01.dtb \
 				sprd-scx35l_sharkls_j3xlte_rev02.dtb \
